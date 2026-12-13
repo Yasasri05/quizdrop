@@ -61,7 +61,7 @@ that teacher's quizzes.
 
 - **Live app:** https://YOUR-APP.onrender.com
 - **Test login:** `demo@quizdrop.app` / `demo1234`
-- **MCP link (demo account):** `https://YOUR-APP.onrender.com/mcp?key=YOUR_DEMO_KEY`
+- **MCP link (demo account):** `https://quizdrop-ghka.onrender.com/mcp?key=qd_CW6yCB7znl3rhX-4m_VxbgIy2T7ZGGg2`
 
 To connect it to Claude:
 1. In Claude, go to **Settings → Connectors → Add custom connector**
